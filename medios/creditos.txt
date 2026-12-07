@@ -1,0 +1,8 @@
+Cartografía referencial de las capas 1, 2 y 3 del MEF, fuente indicada por la capa: INEI. Geometrías simplificadas y proyectadas para la visualización.
+https://ws.mineco.gob.pe/server/rest/services/cartografia_base_limites/MapServer
+Identidad UNAM: documento institucional, Comisión Organizadora, diciembre 2021, página 4.
+https://www.cip.org.pe/publicaciones/2021/diciembre/portal/universidad-nacional-moquegua-concurso-publico.pdf
+Emblema EPIAM: Boletín informativo 1, laboratorios y talleres, abril 2020, portada.
+https://online.flipbuilder.com/xwba/rvuh/files/basic-html/page1.html
+campus.jpg: fotografía aportada al proyecto. Imágenes de sectores y del equipo: ilustraciones generadas para el portal.
+Inter: licencia SIL Open Font License 1.1, incluida en esta carpeta.

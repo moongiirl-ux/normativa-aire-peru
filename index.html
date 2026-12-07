@@ -1,11 +1,15 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Normativa del aire en el Perú</title><link rel="stylesheet" href="estilos.css"></head><body>
-<header><div class="wrap nav"><a class="brand" href="#inicio"><span class="wind" aria-hidden="true">≋</span> Normativa del aire</a><nav aria-label="Principal"><a href="#compendio">Compendio</a><a href="#local">Ilo y Pacocha</a><a href="#historia">Línea de tiempo</a><a href="#equipo">Equipo</a></nav></div></header>
-<main id="inicio"><section class="hero"><div class="wrap portada"><div class="intro"><h1>Calidad del aire<br><em>en el Perú</em></h1><p>Consulta las normas que regulan el aire ambiente y las emisiones atmosféricas.</p><form id="buscar" role="search"><input id="q" aria-label="Buscar norma, contaminante o palabra clave" type="search" placeholder="Busca una norma, PM₂,₅, arsénico…"><button>Buscar</button></form><output id="aviso" aria-live="polite"></output></div><div class="foto" role="img" aria-label="Pabellón universitario en Ilo"></div></div></section>
-<div class="wrap"><section class="actividades"><h2>Explorar por actividad</h2><div id="sectores"></div></section>
-<div class="grid"><section id="compendio"><div class="heading"><h2>Biblioteca normativa</h2><button id="limpiar" class="link">Limpiar filtros</button></div><div class="filtros"><label>Materia<select id="matter"></select></label><label>Ámbito<select id="scope"></select></label><label>Estado o tipo<select id="status"></select></label></div><p id="cuenta" class="muted" aria-live="polite"></p><div id="resultados"></div><button id="mas" class="more">Mostrar más fichas</button></section>
-<aside><h2>Consulta guiada</h2><p>Elige qué necesitas hacer.</p><div id="rutas"></div><div id="paso" aria-live="polite"></div></aside></div>
-<section class="local" id="local"><div><h2>Ilo y Pacocha</h2><p>De la cuenca atmosférica a la estación de monitoreo.</p></div><div id="locales"></div></section>
-<section id="historia"><div class="heading"><h2>Línea de tiempo</h2><label>Ver periodo<select id="decada"><option value="">Todos</option><option>2000–2009</option><option>2010–2019</option><option>2020–2029</option></select></label></div><div id="hitos"></div></section>
-<footer id="equipo"><div><h2>Equipo del proyecto</h2><p>Contaminación y Control Atmosférica</p></div><ul><li>Rocío Lidia Huaman Pari</li><li>Fernando Daniel Rocha Cordova</li><li>Gabrel Alonso Olarte Sanchez</li><li>Alexander Hugo Tarapa Torres</li><li>Estrella Betzabeth Ulloa Mendoza</li></ul></footer></div></main>
-<dialog id="ficha" aria-labelledby="ftitle"><button id="cerrar" aria-label="Cerrar ficha">Cerrar ×</button><div id="detalle"></div></dialog><script src="catalogo.js"></script><script src="portal.js"></script></body></html>
+<html lang="es-PE"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#263b50"><meta name="description" content="Consulta los ECA para aire, los límites de emisión, los métodos de monitoreo y la normativa por actividad y territorio en el Perú.">
+<title>Normativa del aire en el Perú</title>
+<link rel="stylesheet" href="estilos.css"><link rel="stylesheet" href="normas.css"><link rel="stylesheet" href="monitoreo.css">
+</head><body>
+<a class="skip" href="#contenido" onclick="event.preventDefault();document.getElementById('contenido').focus()">Ir al contenido</a>
+<header><div class="institucion wrap"><span id="identidad-unam"><img src="medios/unam.png" alt="">Universidad Nacional de Moquegua</span><span id="identidad-escuela"><img src="medios/epiam.png" alt="">Escuela Profesional de Ingeniería Ambiental</span></div>
+<nav class="barra" aria-label="Navegación principal"><div class="wrap navlinks"><a href="#inicio">Inicio</a><a href="#actividades">Actividades</a><a href="#eca">ECA</a><a href="#lmp">LMP</a><a href="#monitoreo">Monitoreo</a><a href="#mapa">Mapa</a><a href="#biblioteca">Biblioteca</a></div></nav></header>
+<main id="contenido" class="wrap" tabindex="-1"></main>
+<footer class="pie"><div class="wrap foot"><div><strong>Contaminación y Control Atmosférica</strong><p>Escuela Profesional de Ingeniería Ambiental</p></div><details><summary>Integrantes del proyecto</summary><ul><li>Rocío Lidia Huaman Pari</li><li>Fernando Daniel Rocha Cordova</li><li>Gabrel Alonso Olarte Sanchez</li><li>Alexander Hugo Tarapa Torres</li><li>Estrella Betzabeth Ulloa Mendoza</li></ul></details></div></footer>
+<noscript>Activa JavaScript para consultar el catálogo interactivo.</noscript>
+<script src="catalogo.js"></script><script src="normas.js"></script><script src="monitoreo.js"></script><script src="medios/territorios.js"></script><script src="mapa.js"></script><script src="portal.js"></script>
+</body></html>
